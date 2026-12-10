@@ -1,1 +1,1 @@
-n=require('fs').readdirSync('/input/')[0], require('fs').writeFileSync('/output/'+n.replace('in','out'), require('fs').readFileSync('/input/'+n,'utf8').replace(/\d+\n|(.)\1*/g,(m,c)=>c?m.length+c:''))
+z=require('fs').readdirSync('/input/')[0], require('fs').writeFileSync('/output/'+z.replace('in','out'), require('fs').readFileSync('/input/'+z,'utf8').replace(/\d+\n|(.)\1*/g,(a,b)=>b?a.length+b:''))
